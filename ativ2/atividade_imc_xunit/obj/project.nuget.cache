@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ww84VRPNZK0=",
+  "dgSpecHash": "eu8RCTe6zyA=",
   "success": true,
-  "projectFilePath": "D:\\CURSOS A DISTANCIA\\3-Certificados\\SENAI\\Programador FullStack\\UC15-Testes de Back-End\\ativ3\\atividade_imc_xunit\\atividade_imc_xunit.csproj",
+  "projectFilePath": "D:\\CURSOS A DISTANCIA\\3-Certificados\\SENAI\\Programador FullStack\\UC15-Testes de Back-End\\ativ2\\atividade_imc_xunit\\atividade_imc_xunit.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MagnoVGomes\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
     "C:\\Users\\MagnoVGomes\\.nuget\\packages\\microsoft.codecoverage\\17.14.1\\microsoft.codecoverage.17.14.1.nupkg.sha512",

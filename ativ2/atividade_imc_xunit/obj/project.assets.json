@@ -919,11 +919,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\CURSOS A DISTANCIA\\3-Certificados\\SENAI\\Programador FullStack\\UC15-Testes de Back-End\\ativ3\\atividade_imc_xunit\\atividade_imc_xunit.csproj",
+      "projectUniqueName": "D:\\CURSOS A DISTANCIA\\3-Certificados\\SENAI\\Programador FullStack\\UC15-Testes de Back-End\\ativ2\\atividade_imc_xunit\\atividade_imc_xunit.csproj",
       "projectName": "atividade_imc_xunit",
-      "projectPath": "D:\\CURSOS A DISTANCIA\\3-Certificados\\SENAI\\Programador FullStack\\UC15-Testes de Back-End\\ativ3\\atividade_imc_xunit\\atividade_imc_xunit.csproj",
+      "projectPath": "D:\\CURSOS A DISTANCIA\\3-Certificados\\SENAI\\Programador FullStack\\UC15-Testes de Back-End\\ativ2\\atividade_imc_xunit\\atividade_imc_xunit.csproj",
       "packagesPath": "C:\\Users\\MagnoVGomes\\.nuget\\packages\\",
-      "outputPath": "D:\\CURSOS A DISTANCIA\\3-Certificados\\SENAI\\Programador FullStack\\UC15-Testes de Back-End\\ativ3\\atividade_imc_xunit\\obj\\",
+      "outputPath": "D:\\CURSOS A DISTANCIA\\3-Certificados\\SENAI\\Programador FullStack\\UC15-Testes de Back-End\\ativ2\\atividade_imc_xunit\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\MagnoVGomes\\AppData\\Roaming\\NuGet\\NuGet.Config"
