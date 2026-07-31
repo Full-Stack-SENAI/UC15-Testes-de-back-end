@@ -1,0 +1,1626 @@
+WEBVTT
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/8-0
+00:00:05.637 --> 00:00:11.681
+<v Fernanda Murciano Cidade>Muito boa noite, pessoal.
+Estamos iniciando hoje a nossa aula,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/8-1
+00:00:11.681 --> 00:00:16.477
+<v Fernanda Murciano Cidade>a nossa primeira aula de text de para
+back end e.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/9-0
+00:00:17.557 --> 00:00:23.839
+<v Fernanda Murciano Cidade>É, hoje a gente vai ver um pouco.
+A gente viu ao longo do das UCs o teste</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/9-1
+00:00:23.839 --> 00:00:28.509
+<v Fernanda Murciano Cidade>para front-end,
+que é os testes que nós fazemos ali no</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/9-2
+00:00:28.509 --> 00:00:32.499
+<v Fernanda Murciano Cidade>front,
+mas nós temos também os testes na parte</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/9-3
+00:00:32.499 --> 00:00:33.517
+<v Fernanda Murciano Cidade>do back-end.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/10-0
+00:00:34.157 --> 00:00:34.957
+<v Fernanda Murciano Cidade>Certo.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/11-0
+00:00:36.637 --> 00:00:39.597
+<v Fernanda Murciano Cidade>Deixa pegar aqui uma coisinha.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/12-0
+00:00:41.037 --> 00:00:42.797
+<v Fernanda Murciano Cidade>Um momentinho.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/18-0
+00:01:16.397 --> 00:01:17.997
+<v Fernanda Murciano Cidade>Perfeito, agora sim.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/20-0
+00:01:18.837 --> 00:01:20.397
+<v Fernanda Murciano Cidade>Então, beleza.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/23-0
+00:01:22.517 --> 00:01:27.333
+<v Fernanda Murciano Cidade>Me apresentando a sua professora fernanda
+cidade, fiz tecnólogo em banco de dados,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/23-1
+00:01:27.333 --> 00:01:31.917
+<v Fernanda Murciano Cidade>sou desenvolvedora por step aqui pelo
+Senade de São Caetano do Sul, São Paulo.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/26-0
+00:01:33.677 --> 00:01:40.483
+<v Fernanda Murciano Cidade>E é como eu falei,
+hoje a gente vai ver o teste de back e</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/26-1
+00:01:40.483 --> 00:01:42.477
+<v Fernanda Murciano Cidade>tudo mais, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/30-0
+00:01:43.677 --> 00:01:49.788
+<v Fernanda Murciano Cidade>Então, por que a gente devia testar?
+Vamos imaginar o seguinte, o programador,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/30-1
+00:01:49.788 --> 00:01:55.202
+<v Fernanda Murciano Cidade>ele examina o projeto e ele publica sem
+realizar os testes adequados,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/30-2
+00:01:55.202 --> 00:01:58.837
+<v Fernanda Murciano Cidade>como a gente viu na parte de front,
+os testes.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/34-0
+00:01:58.917 --> 00:02:03.853
+<v Fernanda Murciano Cidade>Às vezes é o teste de estresse,
+o teste de quantos uploads nós podemos</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/34-1
+00:02:03.853 --> 00:02:09.345
+<v Fernanda Murciano Cidade>fazer, dependendo do sistema. Então,
+vários dos testes que nós podemos fazer e</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/34-2
+00:02:09.345 --> 00:02:14.837
+<v Fernanda Murciano Cidade>que nós devemos fazer para ele se manter
+adequado, certo? E aí o que acontece?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/39-0
+00:02:16.317 --> 00:02:22.704
+<v Fernanda Murciano Cidade>Vamos lá, o que acontece? O os usuários,
+eles começam a encontrar falhas que não</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/39-1
+00:02:22.704 --> 00:02:29.012
+<v Fernanda Murciano Cidade>foram vistas durante o desenvolvimento.
+E aí isso acaba gerando uma frustração,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/39-2
+00:02:29.012 --> 00:02:32.797
+<v Fernanda Murciano Cidade>a perda de confiança até o prejuízo
+financeiro.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/43-0
+00:02:33.837 --> 00:02:40.483
+<v Fernanda Murciano Cidade>Porque eu digo isso como consumidora,
+eu não tenho se um site, um aplicativo,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/43-1
+00:02:40.483 --> 00:02:46.192
+<v Fernanda Murciano Cidade>ele me gera uma frustração.
+Eu já vou lá com a que é esse e eu não</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/43-2
+00:02:46.192 --> 00:02:48.237
+<v Fernanda Murciano Cidade>precisava muito daquele.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/46-0
+00:02:48.557 --> 00:02:55.115
+<v Fernanda Murciano Cidade>Aplicativo e tudo mais.
+Tanto eu não recomendo quanto eu não faço</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/46-1
+00:02:55.115 --> 00:03:00.877
+<v Fernanda Murciano Cidade>questão de usar.
+Eu pego algum que tenha que seja melhor.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/50-0
+00:03:03.037 --> 00:03:07.097
+<v Fernanda Murciano Cidade>É. E por outro lado,
+quando a gente usa os testes,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/50-1
+00:03:07.097 --> 00:03:13.545
+<v Fernanda Murciano Cidade>a gente realiza os testes desde o início,
+a gente consegue corrigir os problemas</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/50-2
+00:03:13.545 --> 00:03:19.117
+<v Fernanda Murciano Cidade>antes mesmo de lançar um sistema.
+E é assim, a gente reduz o risco e.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/53-0
+00:03:19.277 --> 00:03:25.437
+<v Fernanda Murciano Cidade>A gente passa confiança para quem vai
+usar, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/54-0
+00:03:26.957 --> 00:03:27.437
+<v Fernanda Murciano Cidade>Então.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/55-0
+00:03:28.797 --> 00:03:28.957
+<v Fernanda Murciano Cidade>T.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/57-0
+00:03:30.357 --> 00:03:34.237
+<v Fernanda Murciano Cidade>Então é alguns exemplos que nós temos.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/59-0
+00:03:35.757 --> 00:03:38.797
+<v Fernanda Murciano Cidade>Deixa eu passar os slides e deixar
+bonitinho.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/61-0
+00:03:40.317 --> 00:03:43.357
+<v Fernanda Murciano Cidade>Beleza, então o.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/64-0
+00:03:45.357 --> 00:03:51.837
+<v Fernanda Murciano Cidade>A gente tem 2 exemplos bem marcantes para
+a gente entender a importância dos testes.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/68-0
+00:03:53.757 --> 00:04:02.274
+<v Fernanda Murciano Cidade>Que seria o sai o as visualizações do
+vídeo do YouTube do da música Gangnam</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/68-1
+00:04:02.274 --> 00:04:08.437
+<v Fernanda Murciano Cidade>Style, que foi lançado em 2014.
+Essa esse vídeo ele é.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/72-0
+00:04:09.037 --> 00:04:16.543
+<v Fernanda Murciano Cidade>Ultrapassou um limite que nem AO próprio
+YouTube sabia as visualizações do YouTube,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/72-1
+00:04:16.543 --> 00:04:22.797
+<v Fernanda Murciano Cidade>e aí ela ultrapassou esse limite de
+visualizações que previa ali por.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/76-0
+00:04:23.997 --> 00:04:30.307
+<v Fernanda Murciano Cidade>2 e tanto bilhões de visualizações e esse
+valor ele era o limite,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/76-1
+00:04:30.307 --> 00:04:34.705
+<v Fernanda Murciano Cidade>era o limite de um número inteiro de 32
+bits.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/76-2
+00:04:34.705 --> 00:04:41.397
+<v Fernanda Murciano Cidade>E aí o resultado foi que a as
+visualizações elas passaram a aparecer.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/77-0
+00:04:41.917 --> 00:04:43.837
+<v Fernanda Murciano Cidade>Com números negativos.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/81-0
+00:04:45.117 --> 00:04:51.678
+<v Fernanda Murciano Cidade>Claro que isso daí são coisas que nós não
+podemos nem prever, não é? Eu não.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/81-1
+00:04:51.678 --> 00:04:55.597
+<v Fernanda Murciano Cidade>Até aquele momento o YouTube não sabia
+que o.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/86-0
+00:04:56.877 --> 00:05:06.063
+<v Fernanda Murciano Cidade>Uma música, um vídeo. Ele estava ali. É,
+ele podia passar disso. Então pouco tempo,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/86-1
+00:05:06.063 --> 00:05:15.357
+<v Fernanda Murciano Cidade>porque o YouTube já ele estava com 4 anos,
+mais ou menos que estava funcionando ali.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/87-0
+00:05:15.837 --> 00:05:18.157
+<v Fernanda Murciano Cidade>E as pessoas utilizando?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/91-0
+00:05:19.357 --> 00:05:25.215
+<v Fernanda Murciano Cidade>E aí Gangnam Style foi lançado e a
+empresa não tinha essa noção.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/91-1
+00:05:25.215 --> 00:05:32.154
+<v Fernanda Murciano Cidade>E isso só aconteceu porque não foi
+previsto e testado o caso extremo, claro,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/91-2
+00:05:32.154 --> 00:05:34.317
+<v Fernanda Murciano Cidade>como eu falei até então.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/95-0
+00:05:34.357 --> 00:05:39.323
+<v Fernanda Murciano Cidade>Uma empresa pequena não sabia,
+uma empresa nova, no caso,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/95-1
+00:05:39.323 --> 00:05:45.572
+<v Fernanda Murciano Cidade>ela não sabia que isso acontecer,
+mas a gente podia ter previsto, certo,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/95-2
+00:05:45.572 --> 00:05:48.397
+<v Fernanda Murciano Cidade>aquele pensamento e se acontecer?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/99-0
+00:05:50.877 --> 00:05:57.530
+<v Fernanda Murciano Cidade>E aí o outro exemplo é do lançamento do
+foguete de milhões de dólares que saiu da</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/99-1
+00:05:57.530 --> 00:06:02.397
+<v Fernanda Murciano Cidade>rota por causa de um único erro de
+digitação, o Marine One.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/103-0
+00:06:04.797 --> 00:06:09.744
+<v Fernanda Murciano Cidade>Esse erro,
+ele acabou surgindo para a digitação do</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/103-1
+00:06:09.744 --> 00:06:17.309
+<v Fernanda Murciano Cidade>traço omitido no código de orientação e o
+resultado foi a perda de da missão.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/103-2
+00:06:17.309 --> 00:06:19.637
+<v Fernanda Murciano Cidade>E aí é o que vai na mim.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/105-0
+00:06:19.717 --> 00:06:23.517
+<v Fernanda Murciano Cidade>De hoje em dia há mais de 600000000 de
+dólares.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/109-0
+00:06:25.037 --> 00:06:29.439
+<v Fernanda Murciano Cidade>E esses casos,
+eles acabam mostrando o único erro que</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/109-1
+00:06:29.439 --> 00:06:34.329
+<v Fernanda Murciano Cidade>não foi testado,
+porque ele pode ter um impacto gigantesco.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/109-2
+00:06:34.329 --> 00:06:40.197
+<v Fernanda Murciano Cidade>Quando a gente pensa em erro, pessoal,
+a gente sempre vai pensar nesse.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/111-0
+00:06:40.317 --> 00:06:44.877
+<v Fernanda Murciano Cidade>Nesses extremos de um erro gigantesco,
+certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/112-0
+00:06:45.997 --> 00:06:49.197
+<v Fernanda Murciano Cidade>Então eu vou sempre pensar que o meu.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/118-0
+00:06:51.437 --> 00:06:56.684
+<v Fernanda Murciano Cidade>Se eu não testar a minha empresa,
+ela vai perder dinheiro.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/118-1
+00:06:56.684 --> 00:07:02.376
+<v Fernanda Murciano Cidade>É e não é pouco dinheiro.
+Pensem comigo que se vocês criarem um</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/118-2
+00:07:02.376 --> 00:07:07.445
+<v Fernanda Murciano Cidade>site, uma aplicação,
+um software e esse site e aplicação</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/118-3
+00:07:07.445 --> 00:07:08.957
+<v Fernanda Murciano Cidade>software não for.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/122-0
+00:07:09.517 --> 00:07:13.808
+<v Fernanda Murciano Cidade>É testado,
+além de vocês perderem dinheiro das</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/122-1
+00:07:13.808 --> 00:07:18.007
+<v Fernanda Murciano Cidade>pessoas consumindo a sua aplicação, sua,
+seu,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/122-2
+00:07:18.007 --> 00:07:24.762
+<v Fernanda Murciano Cidade>seu site e essas pessoas não recomendarem,
+porque você vira e fala assim,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/122-3
+00:07:24.762 --> 00:07:27.957
+<v Fernanda Murciano Cidade>eu não recomendo essa empresa aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/123-0
+00:07:28.317 --> 00:07:31.597
+<v Fernanda Murciano Cidade>Você acaba perdendo a credibilidade.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/128-0
+00:07:33.037 --> 00:07:36.802
+<v Fernanda Murciano Cidade>É,
+vocês acabam tendo esse problema e vocês</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/128-1
+00:07:36.802 --> 00:07:40.567
+<v Fernanda Murciano Cidade>vão sendo desfazado e aí perdendo
+dinheiro,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/128-2
+00:07:40.567 --> 00:07:47.497
+<v Fernanda Murciano Cidade>porque a gente tudo que a gente faz é um
+investimento e aí esse investimento não</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/128-3
+00:07:47.497 --> 00:07:49.037
+<v Fernanda Murciano Cidade>vai ter o retorno.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/129-0
+00:07:49.597 --> 00:07:50.157
+<v Fernanda Murciano Cidade>Certo.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/134-0
+00:07:52.477 --> 00:07:59.063
+<v Fernanda Murciano Cidade>E aí também temos um exemplo aqui,
+pessoal, esse exemplo é engraçado,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/134-1
+00:07:59.063 --> 00:08:06.402
+<v Fernanda Murciano Cidade>que é a Uber cobrando o motorista pela
+corrida, então um bug na empresa Uber,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/134-2
+00:08:06.402 --> 00:08:07.437
+<v Fernanda Murciano Cidade>ela acabou.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/137-0
+00:08:08.317 --> 00:08:14.351
+<v Fernanda Murciano Cidade>Que é fazendo com que alguns motoristas
+eles pagassem pela corrida que eles</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/137-1
+00:08:14.351 --> 00:08:18.637
+<v Fernanda Murciano Cidade>realizavam.
+Então imagina vocês querem ganhar 10 BRL?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/141-0
+00:08:19.997 --> 00:08:28.056
+<v Fernanda Murciano Cidade>Mas acaba perdendo 10 BRL, não é?
+E aí o caso aconteceu em Chicago do ano</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/141-1
+00:08:28.056 --> 00:08:34.917
+<v Fernanda Murciano Cidade>aqui ano passado, mas acho que é em 2023,
+se eu não me engano.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/145-0
+00:08:36.157 --> 00:08:39.365
+<v Fernanda Murciano Cidade>Que ele foi noticiado pela insider e
+outros portais,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/145-1
+00:08:39.365 --> 00:08:42.936
+<v Fernanda Murciano Cidade>além de contar com vários relatos de
+motoristas no Reddit,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/145-2
+00:08:42.936 --> 00:08:47.838
+<v Fernanda Murciano Cidade>que é um fórum que a gente tem online.
+O problema ocorreu na cobrança de taxa no</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/145-3
+00:08:47.838 --> 00:08:52.317
+<v Fernanda Murciano Cidade>preço dinâmico e aí aquela cobrada quando
+a demanda por corridas é maior.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/149-0
+00:08:52.757 --> 00:08:58.112
+<v Fernanda Murciano Cidade>Que é a oferta de motoristas em
+determinado local e ao invés de cobrar</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/149-1
+00:08:58.112 --> 00:09:03.166
+<v Fernanda Murciano Cidade>uma taxa dos passageiros,
+o aplicativo ele deduzia uma AO valor da</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/149-2
+00:09:03.166 --> 00:09:07.917
+<v Fernanda Murciano Cidade>remuneração dos deduzia o valor da
+remuneração dos motoristas.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/153-0
+00:09:08.717 --> 00:09:13.875
+<v Fernanda Murciano Cidade>Certo,
+então isso daqui são exemplos que nós</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/153-1
+00:09:13.875 --> 00:09:23.046
+<v Fernanda Murciano Cidade>temos sobre a alguns erros que acontecem,
+então devia ter uma grande demanda de</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/153-2
+00:09:23.046 --> 00:09:24.077
+<v Fernanda Murciano Cidade>corridas.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/156-0
+00:09:24.717 --> 00:09:31.575
+<v Fernanda Murciano Cidade>De é de corridas sendo solicitadas menos
+é e poucos motoristas ali e aí acabou</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/156-1
+00:09:31.575 --> 00:09:32.877
+<v Fernanda Murciano Cidade>rolando um bug.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/158-0
+00:09:34.797 --> 00:09:40.717
+<v Fernanda Murciano Cidade>Não foi ter feito os testes adequados
+neste momento, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/162-0
+00:09:42.077 --> 00:09:51.917
+<v Fernanda Murciano Cidade>E aí nós passamos para o TDD,
+que é o test driving development.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/166-0
+00:09:55.437 --> 00:10:02.197
+<v Fernanda Murciano Cidade>Esse test drive devemos ele é uma técnica
+onde a gente escreve o teste antes de</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/166-1
+00:10:02.197 --> 00:10:05.999
+<v Fernanda Murciano Cidade>escrever o código e aí funciona em 3
+etapas.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/166-2
+00:10:05.999 --> 00:10:11.237
+<v Fernanda Murciano Cidade>Nós escrevemos o teste que falha porque
+não tem código ainda.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/167-0
+00:10:11.637 --> 00:10:12.277
+<v Fernanda Murciano Cidade>Gelese.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/171-0
+00:10:13.797 --> 00:10:18.393
+<v Fernanda Murciano Cidade>No verde,
+nós criamos o código para fazer o teste,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/171-1
+00:10:18.393 --> 00:10:24.341
+<v Fernanda Murciano Cidade>passar e refactor a gente melhora o
+código sem quebrar os testes.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/171-2
+00:10:24.341 --> 00:10:28.757
+<v Fernanda Murciano Cidade>Os testes unitários,
+eles servem para verificar.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/173-0
+00:10:28.997 --> 00:10:33.717
+<v Fernanda Murciano Cidade>Apenas a parte dos códigos, bem como a.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/176-0
+00:10:35.477 --> 00:10:41.192
+<v Fernanda Murciano Cidade>As funções isoladas e isso é como
+ajudando a detectar os erros rapidamente</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/176-1
+00:10:41.192 --> 00:10:43.477
+<v Fernanda Murciano Cidade>e incentivar as boas práticas.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/178-0
+00:10:47.317 --> 00:10:48.037
+<v Fernanda Murciano Cidade>Beleza.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/182-0
+00:10:49.877 --> 00:10:53.848
+<v Fernanda Murciano Cidade>Aqui a gente acha um lugar onde está o
+erro mais rápido,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/182-1
+00:10:53.848 --> 00:10:58.376
+<v Fernanda Murciano Cidade>evitando perdas de tempo,
+obriga a usar boas práticas e encontra</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/182-2
+00:10:58.376 --> 00:11:02.277
+<v Fernanda Murciano Cidade>erros durante o desenvolvimento,
+poupando tempo, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/183-0
+00:11:03.357 --> 00:11:04.197
+<v Fernanda Murciano Cidade>Uma coisa que.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/188-0
+00:11:08.277 --> 00:11:12.242
+<v Fernanda Murciano Cidade>Uma coisa que a gente precisa falar,
+pessoal,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/188-1
+00:11:12.242 --> 00:11:18.447
+<v Fernanda Murciano Cidade>é que quem faz esses testes é o pessoal
+do QA, o Quality e a segurança,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/188-2
+00:11:18.447 --> 00:11:22.412
+<v Fernanda Murciano Cidade>e aí eles vão planejar,
+eles vão se executar,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/188-3
+00:11:22.412 --> 00:11:24.997
+<v Fernanda Murciano Cidade>eles vão orquestrar os testes.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/192-0
+00:11:25.437 --> 00:11:31.677
+<v Fernanda Murciano Cidade>Para garantir que o sistema ele realmente
+entregue a qualidade e eles não são</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/192-1
+00:11:31.677 --> 00:11:36.157
+<v Fernanda Murciano Cidade>inimigos dos desenvolvedores,
+pelo contrário, eles vão.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/192-2
+00:11:36.157 --> 00:11:41.037
+<v Fernanda Murciano Cidade>A gente sempre trabalha junto com os
+desenvolvedores, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/193-0
+00:11:41.557 --> 00:11:43.157
+<v Fernanda Murciano Cidade>Deixa eu só tomar uma aguinha.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/200-0
+00:11:56.677 --> 00:11:59.957
+<v Fernanda Murciano Cidade>Perfeito, então vamos praticar pessoal.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/202-0
+00:12:01.037 --> 00:12:05.557
+<v Fernanda Murciano Cidade>Deixa eu só pegar aqui só um pouquinho.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/211-0
+00:12:44.517 --> 00:12:51.077
+<v Fernanda Murciano Cidade>Perfeito, deixa eu aqui,
+estou aqui numa turma minha, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/215-0
+00:12:53.077 --> 00:13:00.815
+<v Fernanda Murciano Cidade>Na nossa última c, certo? Aqui, pessoal,
+nós vamos ter algumas atividadezinhas,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/215-1
+00:13:00.815 --> 00:13:06.037
+<v Fernanda Murciano Cidade>o quiz que é o planejamento para teste de
+backlend e.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/217-0
+00:13:07.397 --> 00:13:13.797
+<v Fernanda Murciano Cidade>Nós vamos fazer aqui teste com o unit,
+certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/221-0
+00:13:14.677 --> 00:13:20.082
+<v Fernanda Murciano Cidade>E aí o que tá falando dessa atividade?
+Você realizar um desenho do teste de</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/221-1
+00:13:20.082 --> 00:13:25.842
+<v Fernanda Murciano Cidade>sistema de calculadora IMC utilizando o
+framework xunity nos arquivos ou modelos</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/221-2
+00:13:25.842 --> 00:13:27.477
+<v Fernanda Murciano Cidade>piriri parará perfeito.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/223-0
+00:13:28.597 --> 00:13:31.237
+<v Fernanda Murciano Cidade>Beleza, deixa eu pegar aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/225-0
+00:13:39.797 --> 00:13:41.237
+<v Fernanda Murciano Cidade>Vamos entrar?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/226-0
+00:13:42.437 --> 00:13:42.837
+<v Fernanda Murciano Cidade>No.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/228-0
+00:13:45.397 --> 00:13:50.037
+<v Fernanda Murciano Cidade>Deixa eu puxar aqui e organizar minhas
+pastinhas rapidinho.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/232-0
+00:13:51.037 --> 00:14:00.597
+<v Fernanda Murciano Cidade>Perfeito, bom, vamos criar aqui uma pasta,
+eu vou colocar o nome DeX unity.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/233-0
+00:14:02.437 --> 00:14:03.157
+<v Fernanda Murciano Cidade>Beleza.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/239-0
+00:14:18.157 --> 00:14:21.126
+<v Fernanda Murciano Cidade>Beleza,
+então eu vou aqui que eu vou um tom</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/239-1
+00:14:21.126 --> 00:14:22.677
+<v Fernanda Murciano Cidade>direito abrir com code.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/241-0
+00:14:25.477 --> 00:14:28.757
+<v Fernanda Murciano Cidade>Aumentar aqui o meu vs code pra vocês
+verem melhor.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/244-0
+00:14:32.277 --> 00:14:40.197
+<v Fernanda Murciano Cidade>Aí, perfeito, antes de tudo, pessoal,
+vamos aqui é nas extensões.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/246-0
+00:14:42.837 --> 00:14:45.557
+<v Fernanda Murciano Cidade>Vocês procurem você Sharp.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/251-0
+00:14:46.957 --> 00:14:52.007
+<v Fernanda Murciano Cidade>Certo? E aí a gente vai aqui,
+esse da Microsoft, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/251-1
+00:14:52.007 --> 00:14:58.861
+<v Fernanda Murciano Cidade>Que é uma extensão que vai que vai
+permitir que a gente utilize programa em</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/251-2
+00:14:58.861 --> 00:15:01.837
+<v Fernanda Murciano Cidade>C sharp dentro do VS code, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/255-0
+00:15:02.677 --> 00:15:08.727
+<v Fernanda Murciano Cidade>Neste caso, eu estou com é,
+eu já estou com ele instalado, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/255-1
+00:15:08.727 --> 00:15:14.961
+<v Fernanda Murciano Cidade>Mas é só instalar normalmente.
+E o outro que nós vamos utilizar é o</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/255-2
+00:15:14.961 --> 00:15:15.877
+<v Fernanda Murciano Cidade>ponto net.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/257-0
+00:15:16.997 --> 00:15:22.677
+<v Fernanda Murciano Cidade>Aqui é esse aqui ponto net core test
+Explorer, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/260-0
+00:15:24.117 --> 00:15:29.473
+<v Fernanda Murciano Cidade>Feito isso,
+nós vamos aqui no terminal do terminal,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/260-1
+00:15:29.473 --> 00:15:33.077
+<v Fernanda Murciano Cidade>deixa eu ganhar espaço aqui, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/262-0
+00:15:34.637 --> 00:15:39.397
+<v Fernanda Murciano Cidade>Vamos ser aqui dot net.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/263-0
+00:15:40.757 --> 00:15:41.637
+<v Fernanda Murciano Cidade>Neo.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/266-0
+00:15:46.117 --> 00:15:48.677
+<v Fernanda Murciano Cidade>Menos n de navio.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/267-0
+00:15:50.117 --> 00:15:51.717
+<v Fernanda Murciano Cidade>Atividade.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/270-0
+00:15:52.677 --> 00:15:57.637
+<v Fernanda Murciano Cidade>Underline EMC underline X.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/271-0
+00:15:59.157 --> 00:16:02.197
+<v Fernanda Murciano Cidade>E da enter processando.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/275-0
+00:16:04.597 --> 00:16:12.597
+<v Fernanda Murciano Cidade>E aí aqui ele criou um arquivo.
+net atividade bonitinho, beleza?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/276-0
+00:16:16.917 --> 00:16:17.797
+<v Fernanda Murciano Cidade>Beleza.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/279-0
+00:16:23.637 --> 00:16:26.437
+<v Fernanda Murciano Cidade>Aqui, pessoal, vamos ver que é bonitinho.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/281-0
+00:16:28.757 --> 00:16:32.117
+<v Fernanda Murciano Cidade>Papá pegar IMC ZIP.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/283-0
+00:16:33.557 --> 00:16:37.797
+<v Fernanda Murciano Cidade>E vamos baixar, vamos descompactar.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/285-0
+00:16:40.357 --> 00:16:40.997
+<v Fernanda Murciano Cidade>Okay.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/287-0
+00:16:42.157 --> 00:16:46.677
+<v Fernanda Murciano Cidade>Botão direito, extrair tudo, extrair.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/289-0
+00:16:49.197 --> 00:16:49.877
+<v Fernanda Murciano Cidade>Belese.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/291-0
+00:16:52.357 --> 00:16:55.797
+<v Fernanda Murciano Cidade>Esse aqui eu vou dar um control x.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/292-0
+00:16:57.637 --> 00:16:58.117
+<v Fernanda Murciano Cidade>Hey.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/297-0
+00:17:00.917 --> 00:17:07.871
+<v Fernanda Murciano Cidade>Olá aqui na minha pastinha beleza,
+a gente vai precisar desse arquivozinho,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/297-1
+00:17:07.871 --> 00:17:11.988
+<v Fernanda Murciano Cidade>então nosso arquivo vai ficar assim
+pessoal,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/297-2
+00:17:11.988 --> 00:17:16.197
+<v Fernanda Murciano Cidade>deixa eu mostrar aqui pra vocês nós
+executar.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/300-0
+00:17:16.237 --> 00:17:25.557
+<v Fernanda Murciano Cidade>Estamos aqui a atividade IMC, beleza?
+E nós temos o IMC aqui, beleza? OPA.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/302-0
+00:17:30.077 --> 00:17:30.837
+<v Fernanda Murciano Cidade>Eita.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/304-0
+00:17:34.837 --> 00:17:35.317
+<v Fernanda Murciano Cidade>For sure.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/306-0
+00:17:38.517 --> 00:17:41.957
+<v Fernanda Murciano Cidade>Eu, eu aqui, viu uma terminal, beleza?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/310-0
+00:17:43.437 --> 00:17:48.606
+<v Fernanda Murciano Cidade>Beleza,
+criamos aqui essa pastinha atividade IMC,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/310-1
+00:17:48.606 --> 00:17:53.569
+<v Fernanda Murciano Cidade>então nós vamos entrar dentro dela no
+terminal,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/310-2
+00:17:53.569 --> 00:17:58.117
+<v Fernanda Murciano Cidade>então CD atividade underline IMC
+underline.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/311-0
+00:17:58.757 --> 00:18:00.037
+<v Fernanda Murciano Cidade>Shizunichi.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/316-0
+00:18:01.157 --> 00:18:05.466
+<v Fernanda Murciano Cidade>Beleza,
+ele vai aparecer assim aqui para mim,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/316-1
+00:18:05.466 --> 00:18:10.898
+<v Fernanda Murciano Cidade>beleza? No caso,
+aqui está tudo o caminho do meu, do meu,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/316-2
+00:18:10.898 --> 00:18:16.517
+<v Fernanda Murciano Cidade>da minha pasta e atividade MC dentro dela
+dotnet novamente.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/317-0
+00:18:18.117 --> 00:18:18.757
+<v Fernanda Murciano Cidade>Beach.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/319-0
+00:18:24.637 --> 00:18:25.317
+<v Fernanda Murciano Cidade>Feito.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/323-0
+00:18:29.477 --> 00:18:36.477
+<v Fernanda Murciano Cidade>E aí foi criada a pasta aqui,
+bin debug net 8.0.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/325-0
+00:18:41.317 --> 00:18:42.037
+<v Fernanda Murciano Cidade>E aí?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/327-0
+00:18:47.637 --> 00:18:51.077
+<v Fernanda Murciano Cidade>Nós vamos aqui, vamos colocar aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/329-0
+00:18:52.277 --> 00:18:55.717
+<v Fernanda Murciano Cidade>Vamos mover IMC, beleza?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/331-0
+00:18:57.077 --> 00:18:59.557
+<v Fernanda Murciano Cidade>E nós vamos.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/333-0
+00:19:02.637 --> 00:19:04.277
+<v Fernanda Murciano Cidade>Pegar esse aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/334-0
+00:19:05.237 --> 00:19:05.717
+<v Fernanda Murciano Cidade>Sir.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/337-0
+00:19:10.277 --> 00:19:12.117
+<v Fernanda Murciano Cidade>Ta ta ta ta.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/339-0
+00:19:16.197 --> 00:19:17.237
+<v Fernanda Murciano Cidade>Be sure.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/341-0
+00:19:25.157 --> 00:19:26.597
+<v Fernanda Murciano Cidade>Nós vamos aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/344-0
+00:19:29.717 --> 00:19:32.917
+<v Fernanda Murciano Cidade>Namespace atividade e Piriri parará.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/346-0
+00:19:39.797 --> 00:19:40.357
+<v Fernanda Murciano Cidade>Will.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/347-0
+00:19:41.957 --> 00:19:42.437
+<v Fernanda Murciano Cidade>Aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/350-0
+00:19:44.757 --> 00:19:47.717
+<v Fernanda Murciano Cidade>Aqui nós vamos publique voz de.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/351-0
+00:19:49.077 --> 00:19:50.517
+<v Fernanda Murciano Cidade>Teste.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/354-0
+00:19:54.237 --> 00:19:55.157
+<v Fernanda Murciano Cidade>Underline.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/356-0
+00:19:58.757 --> 00:20:04.597
+<v Fernanda Murciano Cidade>Quando é Lane, IMIMC fecha parentes,
+beleza.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/358-0
+00:20:07.557 --> 00:20:10.997
+<v Fernanda Murciano Cidade>Vou fechar aqui pra gente ganhar espaço.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/361-0
+00:20:13.317 --> 00:20:18.837
+<v Fernanda Murciano Cidade>e aí nós vamos criar uma variável double</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/363-0
+00:20:20.197 --> 00:20:23.877
+<v Fernanda Murciano Cidade>IMC underline previsto.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/365-0
+00:20:24.637 --> 00:20:28.837
+<v Fernanda Murciano Cidade>Que vai receber, por exemplo, tentei um.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/367-0
+00:20:29.957 --> 00:20:35.157
+<v Fernanda Murciano Cidade>25 eu vou mostrar para vocês que eu gosto
+de.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/368-0
+00:20:36.837 --> 00:20:37.717
+<v Fernanda Murciano Cidade>Te fica.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/372-0
+00:20:42.077 --> 00:20:49.557
+<v Fernanda Murciano Cidade>Beleza,
+calculadora precisa de calculadora, não.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/376-0
+00:20:50.637 --> 00:20:55.716
+<v Fernanda Murciano Cidade>o IMC pessoal,
+ele vai pegar o peso e a altura e</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/376-1
+00:20:55.716 --> 00:21:00.277
+<v Fernanda Murciano Cidade>estipular o que você,
+qual que é o seu IMC,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/376-2
+00:21:00.277 --> 00:21:07.117
+<v Fernanda Murciano Cidade>qual que é o seu peso ideal e tudo mais?
+Qual o valor do seu IMC?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/380-0
+00:21:07.797 --> 00:21:12.789
+<v Fernanda Murciano Cidade>E aí, com isso,
+vai falar que você está com baixo peso</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/380-1
+00:21:12.789 --> 00:21:18.597
+<v Fernanda Murciano Cidade>normal, sobrepeso, obesidade e por aí vai,
+certo? Tem até aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/384-0
+00:21:19.877 --> 00:21:27.184
+<v Fernanda Murciano Cidade>Obesidade grau 1, grau 2 igual 3, beleza?
+Sim, 3125.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/384-1
+00:21:27.184 --> 00:21:35.317
+<v Fernanda Murciano Cidade>Então a gente vai verificar aqui 31 é
+menor que 18, não é?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/385-0
+00:21:35.357 --> 00:21:37.237
+<v Fernanda Murciano Cidade>Então a pessoa já não está em baixo peso.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/390-0
+00:21:38.597 --> 00:21:46.112
+<v Fernanda Murciano Cidade>Ela está entre 18 e 24, não está.
+Então ela não tem um peso normal.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/390-1
+00:21:46.112 --> 00:21:53.957
+<v Fernanda Murciano Cidade>Está de 25 a 29 também não.
+Então maior que 30 daria obesidade, certo?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/391-0
+00:21:54.677 --> 00:21:59.717
+<v Fernanda Murciano Cidade>Então esse é o ideal pra gente,
+vamos pegar cadê aqui, beleza?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/393-0
+00:22:01.237 --> 00:22:01.957
+<v Fernanda Murciano Cidade>E aí?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/394-0
+00:22:04.197 --> 00:22:05.477
+<v Fernanda Murciano Cidade>IMC.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/396-0
+00:22:09.157 --> 00:22:09.637
+<v Fernanda Murciano Cidade>Opa.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/398-0
+00:22:14.077 --> 00:22:14.997
+<v Fernanda Murciano Cidade>MC.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/399-0
+00:22:16.037 --> 00:22:16.517
+<v Fernanda Murciano Cidade>E.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/402-0
+00:22:17.397 --> 00:22:22.797
+<v Fernanda Murciano Cidade>Vai ganhar, vai ser new IMC,
+vamos instanciar aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/404-0
+00:22:25.117 --> 00:22:26.837
+<v Fernanda Murciano Cidade>Deixa eu botar um ponto e vírgula.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/408-0
+00:22:39.237 --> 00:22:39.957
+<v Fernanda Murciano Cidade>ふーん。</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/411-0
+00:22:44.437 --> 00:22:46.837
+<v Fernanda Murciano Cidade>Não, vou me clicar assim, MC.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/412-0
+00:22:49.237 --> 00:22:50.357
+<v Fernanda Murciano Cidade>MC.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/418-0
+00:23:04.437 --> 00:23:06.757
+<v Fernanda Murciano Cidade>Je vais vers qui qu'est-ce qui est
+t'accontessé.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/424-0
+00:23:22.597 --> 00:23:24.677
+<v Fernanda Murciano Cidade>ふーんふーん。</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/426-0
+00:23:26.397 --> 00:23:29.717
+<v Fernanda Murciano Cidade>Deixa eu ver aqui, espera aí, espera aí.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/427-0
+00:23:31.037 --> 00:23:31.637
+<v Fernanda Murciano Cidade>Hi.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/429-0
+00:23:34.117 --> 00:23:37.317
+<v Fernanda Murciano Cidade>E ponto vírgula, beleza.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/434-0
+00:23:48.997 --> 00:23:52.677
+<v Fernanda Murciano Cidade>Agora sim, agora sim,
+tem uma corrigidinha.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/438-0
+00:23:54.917 --> 00:24:01.377
+<v Fernanda Murciano Cidade>E aí e ponto peso.
+Então eu estou chamando aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/438-1
+00:24:01.377 --> 00:24:07.310
+<v Fernanda Murciano Cidade>Eu dei aqui IMC, não é?
+Chamei a classe IMC,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/438-2
+00:24:07.310 --> 00:24:11.397
+<v Fernanda Murciano Cidade>apelidei ela de IE peguei aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/441-0
+00:24:13.237 --> 00:24:19.957
+<v Fernanda Murciano Cidade>New IMC beleza e aqui eu estou chamando
+IIMC de.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/444-0
+00:24:21.477 --> 00:24:29.868
+<v Fernanda Murciano Cidade>Eu chamando aqui, cadê o peso? Aqui peso,
+então eu te atribuindo o valor a peso</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/444-1
+00:24:29.868 --> 00:24:30.917
+<v Fernanda Murciano Cidade>aqui peso.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/446-0
+00:24:32.197 --> 00:24:34.997
+<v Fernanda Murciano Cidade>Igual a 80 vírgula.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/447-0
+00:24:36.997 --> 00:24:37.637
+<v Fernanda Murciano Cidade>Elisa.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/450-0
+00:24:38.717 --> 00:24:44.046
+<v Fernanda Murciano Cidade>Estão aqui peso para ele fazer o cálculo
+lá. Peso está valendo 80,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/450-1
+00:24:44.046 --> 00:24:45.477
+<v Fernanda Murciano Cidade>vou comentar aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/453-0
+00:24:49.517 --> 00:24:54.677
+<v Fernanda Murciano Cidade>Peso agora vale 80, beleza?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/455-0
+00:24:56.357 --> 00:25:00.517
+<v Fernanda Murciano Cidade>Vou chamar de novo e ponto altura.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/457-0
+00:25:02.517 --> 00:25:05.237
+<v Fernanda Murciano Cidade>Igual a 1 e 60.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/458-0
+00:25:08.077 --> 00:25:09.557
+<v Fernanda Murciano Cidade>Vamos aqui de novo.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/461-0
+00:25:17.477 --> 00:25:18.797
+<v Fernanda Murciano Cidade>Pronto 1060.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/463-0
+00:25:22.597 --> 00:25:23.157
+<v Fernanda Murciano Cidade>E.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/467-0
+00:25:25.877 --> 00:25:34.184
+<v Fernanda Murciano Cidade>Calcular MC aí aqui, pessoal,
+a gente já vai chamar essa funçãozinha</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/467-1
+00:25:34.184 --> 00:25:38.277
+<v Fernanda Murciano Cidade>para ela fazer a nossa matemática.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/471-0
+00:25:39.157 --> 00:25:48.039
+<v Fernanda Murciano Cidade>IMC vai receber peso sobre a altura,
+altura vezes 2, basicamente esse aqui,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/471-1
+00:25:48.039 --> 00:25:51.077
+<v Fernanda Murciano Cidade>esse cálculo aqui, beleza?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/474-0
+00:25:56.197 --> 00:26:00.437
+<v Fernanda Murciano Cidade>Ec abre e fecha parentes, ponto e vírgula,
+beleza.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/476-0
+00:26:01.637 --> 00:26:06.997
+<v Fernanda Murciano Cidade>E assert ponto e qual?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/480-0
+00:26:11.717 --> 00:26:22.197
+<v Fernanda Murciano Cidade>Abre e fecha parênteses IMC underline
+previsto vírgula e ponto IMC.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/481-0
+00:26:23.237 --> 00:26:24.117
+<v Fernanda Murciano Cidade>Certo.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/484-0
+00:26:29.717 --> 00:26:30.997
+<v Fernanda Murciano Cidade>E aí, pessoal?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/490-0
+00:26:44.317 --> 00:26:48.308
+<v Fernanda Murciano Cidade>Deixa eu colocar o ponto e vírgula.
+Eu sempre esqueço do ponto e vírgula.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/490-1
+00:26:48.308 --> 00:26:50.357
+<v Fernanda Murciano Cidade>Estou acostumada com outras linguagem.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/492-0
+00:26:53.037 --> 00:26:54.837
+<v Fernanda Murciano Cidade>Deixa eu pegar aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/494-0
+00:26:58.917 --> 00:26:59.557
+<v Fernanda Murciano Cidade>Phillips.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/496-0
+00:27:00.637 --> 00:27:03.397
+<v Fernanda Murciano Cidade>Saindo aqui de segundo da sua chaves.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/497-0
+00:27:04.757 --> 00:27:06.997
+<v Fernanda Murciano Cidade>Nós vamos aqui colchetes.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/499-0
+00:27:08.757 --> 00:27:10.917
+<v Fernanda Murciano Cidade>Eori Lisa.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/501-0
+00:27:12.757 --> 00:27:15.397
+<v Fernanda Murciano Cidade>E aí eu vou ficar chamando aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/502-0
+00:27:17.157 --> 00:27:17.397
+<v Fernanda Murciano Cidade>All.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/506-0
+00:27:19.277 --> 00:27:24.421
+<v Fernanda Murciano Cidade>Porque aqui ele chamou o cálcular IMC,
+cálcular IMC,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/506-1
+00:27:24.421 --> 00:27:30.437
+<v Fernanda Murciano Cidade>depois que ele fez é o cálcular IMC.
+Ele vai fazer isso aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/508-0
+00:27:31.957 --> 00:27:35.317
+<v Fernanda Murciano Cidade>E ele vai fazer essa comparação aqui,
+então?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/510-0
+00:27:38.677 --> 00:27:40.037
+<v Fernanda Murciano Cidade>Colchetes.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/514-0
+00:27:41.237 --> 00:27:50.885
+<v Fernanda Murciano Cidade>Inline data perfeito,
+abre e fecha parênteses e aspas dentro</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/514-1
+00:27:50.885 --> 00:27:54.997
+<v Fernanda Murciano Cidade>dos parênteses a baixo do.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/516-0
+00:27:56.917 --> 00:27:58.437
+<v Fernanda Murciano Cidade>Do peso.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/517-0
+00:28:02.197 --> 00:28:02.597
+<v Fernanda Murciano Cidade>It.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/520-0
+00:28:04.277 --> 00:28:08.677
+<v Fernanda Murciano Cidade>Colchetes online data.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/522-0
+00:28:09.957 --> 00:28:13.717
+<v Fernanda Murciano Cidade>Fecha parentes, abre aspas peso.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/523-0
+00:28:15.157 --> 00:28:16.357
+<v Fernanda Murciano Cidade>Normal.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/526-0
+00:28:18.597 --> 00:28:24.837
+<v Fernanda Murciano Cidade>Colchetes in line data fecha parênteses.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/528-0
+00:28:26.037 --> 00:28:30.277
+<v Fernanda Murciano Cidade>Aspas doplas sobre ver.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/530-0
+00:28:33.557 --> 00:28:35.957
+<v Fernanda Murciano Cidade>Colchetes, OPA.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/532-0
+00:28:40.037 --> 00:28:40.757
+<v Fernanda Murciano Cidade>In.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/533-0
+00:28:42.757 --> 00:28:44.517
+<v Fernanda Murciano Cidade>Line data.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/536-0
+00:28:46.997 --> 00:28:49.957
+<v Fernanda Murciano Cidade>Sobrepeso tudo junto, sobrepeso.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/537-0
+00:28:51.557 --> 00:28:54.517
+<v Fernanda Murciano Cidade>Abre e fecha parenteses.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/540-0
+00:28:56.437 --> 00:29:00.757
+<v Fernanda Murciano Cidade>Aspas duplas, obesidade.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/541-0
+00:29:02.437 --> 00:29:04.277
+<v Fernanda Murciano Cidade>Então um.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/543-0
+00:29:06.277 --> 00:29:07.397
+<v Fernanda Murciano Cidade>Bochetes.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/545-0
+00:29:10.037 --> 00:29:14.197
+<v Fernanda Murciano Cidade>Line data parentesis.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/547-0
+00:29:15.637 --> 00:29:18.917
+<v Fernanda Murciano Cidade>Abre aspas duplas ou a bz da de.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/549-0
+00:29:20.357 --> 00:29:21.317
+<v Fernanda Murciano Cidade>No.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/550-0
+00:29:22.917 --> 00:29:22.957
+<v Fernanda Murciano Cidade>2.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/553-0
+00:29:30.837 --> 00:29:34.997
+<v Fernanda Murciano Cidade>Cochetes online data.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/557-0
+00:29:37.477 --> 00:29:45.477
+<v Fernanda Murciano Cidade>Esse OPA, abre fecha de parênteses,
+aspas duplas, OBC da de.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/558-0
+00:29:47.557 --> 00:29:48.197
+<v Fernanda Murciano Cidade>Frau.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/560-0
+00:29:49.637 --> 00:29:51.957
+<v Fernanda Murciano Cidade>3 beleza.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/562-0
+00:29:53.717 --> 00:29:56.117
+<v Fernanda Murciano Cidade>Vamos criar aqui o.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/564-0
+00:29:59.077 --> 00:30:04.277
+<v Fernanda Murciano Cidade>Um public void, public void.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/566-0
+00:30:06.077 --> 00:30:07.397
+<v Fernanda Murciano Cidade>Teste.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/571-0
+00:30:09.717 --> 00:30:24.864
+<v Fernanda Murciano Cidade>Underline categoria underline IMC abro e
+fecho parênteses string cat abro e fecha</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/571-1
+00:30:24.864 --> 00:30:26.157
+<v Fernanda Murciano Cidade>chaves.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/574-0
+00:30:28.557 --> 00:30:35.557
+<v Fernanda Murciano Cidade>E aí nós vamos chamar IMC apelidar
+novamente de e vai receber 1000.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/575-0
+00:30:37.157 --> 00:30:39.997
+<v Fernanda Murciano Cidade>IMC ponto e vírgula.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/577-0
+00:30:41.437 --> 00:30:43.597
+<v Fernanda Murciano Cidade>E outro peso.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/579-0
+00:30:45.357 --> 00:30:47.397
+<v Fernanda Murciano Cidade>Igual a 80.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/582-0
+00:30:49.677 --> 00:30:58.237
+<v Fernanda Murciano Cidade>E ponto altura que vai receber 1 ponto 60
+vírgula.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/585-0
+00:31:00.077 --> 00:31:06.797
+<v Fernanda Murciano Cidade>E ponto calcular e MC abre,
+fecha parênteses, ponto e vírgula.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/587-0
+00:31:08.157 --> 00:31:15.677
+<v Fernanda Murciano Cidade>E ponto com AC ficaria e sempre que achar
+parênteses, ponto e vírgula.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/590-0
+00:31:20.037 --> 00:31:24.077
+<v Fernanda Murciano Cidade>Assert ponto e qual?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/593-0
+00:31:25.357 --> 00:31:31.597
+<v Fernanda Murciano Cidade>Abre e fecha parênteses,
+ponto e categoria vírgula cat.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/594-0
+00:31:33.197 --> 00:31:34.237
+<v Fernanda Murciano Cidade>Certo.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/598-0
+00:31:43.197 --> 00:31:46.157
+<v Fernanda Murciano Cidade>E aí, pessoal, vamos salvar isso aqui?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/600-0
+00:31:47.677 --> 00:31:48.717
+<v Fernanda Murciano Cidade>Perisa.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/604-0
+00:31:52.357 --> 00:31:55.967
+<v Fernanda Murciano Cidade>Bom,
+então estamos aqui com o IMC dentro da</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/604-1
+00:31:55.967 --> 00:32:00.726
+<v Fernanda Murciano Cidade>nossa pastinha, nós baixamos,
+descompactamos o nit teste,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/604-2
+00:32:00.726 --> 00:32:03.597
+<v Fernanda Murciano Cidade>nós ele está dando um errinho aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/606-0
+00:32:07.357 --> 00:32:09.437
+<v Fernanda Murciano Cidade>Ah tá é?</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/607-0
+00:32:11.837 --> 00:32:12.797
+<v Fernanda Murciano Cidade>Pera aí, das.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/609-0
+00:32:13.997 --> 00:32:14.557
+<v Fernanda Murciano Cidade>E.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/610-0
+00:32:16.077 --> 00:32:18.077
+<v Fernanda Murciano Cidade>Teresa, aqui tudo.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/613-0
+00:32:22.637 --> 00:32:26.877
+<v Fernanda Murciano Cidade>Pra se explicado, periri parará,
+deixa eu tomar uma aguinha.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/618-0
+00:32:40.397 --> 00:32:42.557
+<v Fernanda Murciano Cidade>E aí nós vamos aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/621-0
+00:32:43.877 --> 00:32:49.997
+<v Fernanda Murciano Cidade>Quando nós podemos assim testar,
+então terminal, novo terminal.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/622-0
+00:32:51.277 --> 00:32:52.157
+<v Fernanda Murciano Cidade>Deixa eu ver aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/624-0
+00:32:56.397 --> 00:32:56.957
+<v Fernanda Murciano Cidade>E aí.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/625-0
+00:32:58.637 --> 00:32:59.757
+<v Fernanda Murciano Cidade>Vamos testar.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/631-0
+00:33:09.997 --> 00:33:15.437
+<v Fernanda Murciano Cidade>Dot net test deixa eu limpar aqui nosso
+clear.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/633-0
+00:33:16.557 --> 00:33:22.157
+<v Fernanda Murciano Cidade>Pronto, beleza, dote, net, taste.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/636-0
+00:33:28.237 --> 00:33:32.890
+<v Fernanda Murciano Cidade>Perfeito aqui, pessoal,
+deixa eu diminuir um pouquinho pra gente</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/636-1
+00:33:32.890 --> 00:33:33.677
+<v Fernanda Murciano Cidade>ver melhor.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/639-0
+00:33:35.437 --> 00:33:42.037
+<v Fernanda Murciano Cidade>É, vamos lá. 5 aprovado, 2 ignorado,
+total 7 perfeito.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/641-0
+00:33:43.837 --> 00:33:48.877
+<v Fernanda Murciano Cidade>Porque ele vamos subir aqui até o look,
+ele vai testar.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/643-0
+00:33:50.397 --> 00:33:52.157
+<v Fernanda Murciano Cidade>Cada um, por exemplo.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/645-0
+00:33:55.157 --> 00:33:57.997
+<v Fernanda Murciano Cidade>Deixa eu ver aqui o aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/648-0
+00:33:59.757 --> 00:34:06.317
+<v Fernanda Murciano Cidade>O IMC previsto é 31,25,
+então ele testou aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/650-0
+00:34:07.877 --> 00:34:14.397
+<v Fernanda Murciano Cidade>IMC é maior que é menor que de 18, não.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/652-0
+00:34:16.677 --> 00:34:17.677
+<v Fernanda Murciano Cidade>Está entre.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/654-0
+00:34:20.157 --> 00:34:22.317
+<v Fernanda Murciano Cidade>18 e 25, não.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/655-0
+00:34:24.517 --> 00:34:26.077
+<v Fernanda Murciano Cidade>E aí aqui ele pegou.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/658-0
+00:34:28.237 --> 00:34:32.676
+<v Fernanda Murciano Cidade>Um arquivo de testes,
+eu sai como não específico,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/658-1
+00:34:32.676 --> 00:34:34.717
+<v Fernanda Murciano Cidade>com falha no sobrepeso.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/660-0
+00:34:36.237 --> 00:34:37.757
+<v Fernanda Murciano Cidade>E aí foi testando.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/661-0
+00:34:38.957 --> 00:34:40.637
+<v Fernanda Murciano Cidade>Caramento de filha.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/663-0
+00:34:42.037 --> 00:34:43.757
+<v Fernanda Murciano Cidade>Pire de parará.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/665-0
+00:34:44.637 --> 00:34:49.437
+<v Fernanda Murciano Cidade>Obesidade, grau 2, grau 3, grau um.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/667-0
+00:34:52.877 --> 00:34:55.277
+<v Fernanda Murciano Cidade>Obesidade e sobrepeso.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/671-0
+00:34:56.277 --> 00:35:07.117
+<v Fernanda Murciano Cidade>2 ignorados, porque não chegavam perto.
+IMC 5 aprovados. Beleza, pessoal? Bom.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/673-0
+00:35:09.717 --> 00:35:13.997
+<v Fernanda Murciano Cidade>Feito isso, vocês podem aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/676-0
+00:35:16.037 --> 00:35:22.275
+<v Fernanda Murciano Cidade>Pegar o arquivo e enviar para a gente,
+certo? Só compactar o arquivo.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/676-1
+00:35:22.275 --> 00:35:25.037
+<v Fernanda Murciano Cidade>Deixa eu pegar aqui para vocês.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/679-0
+00:35:29.197 --> 00:35:35.357
+<v Fernanda Murciano Cidade>Pegando o arquivo,
+botão direito é compactar para zip.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/682-0
+00:35:38.397 --> 00:35:42.877
+<v Fernanda Murciano Cidade>Eu acho que lançou pra minha outra tela,
+pera aí, deixa eu dar uma olhadinha aqui.</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/687-0
+00:35:44.077 --> 00:35:49.792
+<v Fernanda Murciano Cidade>É isso mesmo, beleza, compactou.
+Ou vocês podem fazer melhor postar no</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/687-1
+00:35:49.792 --> 00:35:55.990
+<v Fernanda Murciano Cidade>github de vocês para ter conteúdo ali
+para alimentar o repositório de vocês,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/687-2
+00:35:55.990 --> 00:36:01.222
+<v Fernanda Murciano Cidade>beleza? Bom, de qualquer forma feito,
+podem enviar para a gente,</v>
+
+ef7b2314-0893-4acc-8980-d0e61134ce1b/687-3
+00:36:01.222 --> 00:36:03.637
+<v Fernanda Murciano Cidade>para a gente corrigir, beleza.</v>
