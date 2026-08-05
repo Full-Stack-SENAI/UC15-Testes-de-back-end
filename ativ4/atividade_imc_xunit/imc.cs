@@ -9,7 +9,7 @@ namespace atividade_imc_xunit
 
     public void Calcular_IMC()
     {
-      // imc = peso / altura * altura 
+      // imc = peso / altura * altura;
       // imc = 80kg / (1.60 * 1.60)
       imc = peso / Math.Pow(altura, 2);
       imc = Math.Round(imc, 2);
